@@ -1,0 +1,1 @@
+window.CommandEvent("Hellow World")
