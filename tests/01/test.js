@@ -1,1 +1,1 @@
-window.CommandEvent("Hellow World")
+console.log("Hello World!")
